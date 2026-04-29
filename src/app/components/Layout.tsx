@@ -25,8 +25,8 @@ export const Layout = () => {
   return (
     <div className={`min-h-screen flex flex-col ${theme === "dark" ? "bg-gray-900 text-white" : "bg-gray-50 text-gray-900"} font-sans transition-colors duration-300`}>
       {/* Top Header */}
-      <header className={`sticky top-0 z-40 backdrop-blur-md bg-opacity-80 border-b ${theme === "dark" ? "bg-gray-900 border-gray-800" : "bg-white border-gray-200"} px-4 py-3 flex items-center justify-between gap-4`}>
-        <div className="flex items-center">
+      <header className={`sticky top-0 z-40 backdrop-blur-md bg-opacity-80 border-b ${theme === "dark" ? "bg-gray-900 border-gray-800" : "bg-white border-gray-200"} px-4 py-3 flex items-center justify-end md:justify-between gap-4`}>
+        <div className="hidden md:flex items-center">
           <img src={logoImg} alt="Xolal JOJ" className="h-10 w-auto" />
         </div>
 
